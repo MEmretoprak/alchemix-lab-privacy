@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alchemix Lab — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090e18;
+      --card: #101829;
+      --border: #23314d;
+      --text: #e6eefc;
+      --muted: #93a4c3;
+      --accent: #5ef2d2;
+      --accent2: #9f75ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #13203a 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: 0.02em;
+    }
+    .brand span {
+      color: var(--accent);
+    }
+    .lang-btns {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-btns button {
+      background: #17233b;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btns button.active {
+      background: linear-gradient(135deg, var(--accent), #36b5ff);
+      color: #06131f;
+      border-color: transparent;
+    }
+    h2 {
+      font-size: 17px;
+      color: var(--accent);
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+    p, li {
+      color: #d6e0f5;
+      font-size: 15px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: -6px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(94, 242, 210, 0.12);
+      color: var(--accent);
+      border: 1px solid rgba(94, 242, 210, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="#5ef2d2" stroke-width="3" stroke-linecap="round">
+          <path d="M16 7h16M20 7v11L9 36q-2 5 4 5h22q6 0 4-5L28 18V7"/>
+          <path d="M14 29q5-4 10 0t10 0" stroke="#9f75ff"/>
+        </svg>
+        <div>
+          <h1>ALCHEM<span>IX</span> LAB</h1>
+          <div class="meta">Mety Studio · Android Application (com.alchemixlab.sandbox)</div>
+        </div>
+      </div>
+      <div class="lang-btns">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <article id="lang-en">
+      <div class="badge">Privacy Policy · Last Updated: December 30, 2026</div>
+      <p>
+        <strong>Alchemix Lab</strong> (package ID: <code>com.alchemixlab.sandbox</code>), developed by <strong>Mety Studio</strong>, is an offline falling-sand physics and sandbox battle game. We respect your privacy and designed the app to work without collecting personal data.
+      </p>
+
+      <h2>1. Data Collection &amp; Sharing</h2>
+      <p>
+        Alchemix Lab does <strong>not</strong> collect, store, transmit, or sell any personal information, account credentials, contacts, location data, photos, audio recordings, or device identifiers to external servers.
+      </p>
+
+      <h2>2. Local Device Storage</h2>
+      <p>
+        Your game progress (such as unlocked discoveries, saved scene codes, language choice, and audio volume settings) is stored strictly locally on your device using standard browser/app storage (<code>localStorage</code>). You can clear this data at any time from the in-game reset option or your device's app settings.
+      </p>
+
+      <h2>3. Permissions</h2>
+      <ul>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used solely for optional haptic feedback during explosions and combat impacts.</li>
+        <li><strong>Network Access (<code>INTERNET</code>):</strong> Included by the Android WebView framework; the game itself runs completely offline and does not transmit gameplay telemetry or user data.</li>
+      </ul>
+
+      <h2>4. Third-Party Services &amp; Advertising</h2>
+      <p>
+        The current version of Alchemix Lab contains no third-party advertising SDKs, analytics trackers, or in-app purchases. If optional advertising (such as Google AdMob) is introduced in a future update, this Privacy Policy and the Google Play Data Safety section will be updated prior to release.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Alchemix Lab is intended for a general audience aged 13 and older and does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your region).
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time when new features are added. Any changes will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy or Alchemix Lab, please contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:metystudio02@gmail.com">metystudio02@gmail.com</a>
+      </p>
+    </article>
+
+    <!-- TURKISH -->
+    <article id="lang-tr" class="hidden">
+      <div class="badge">Gizlilik Politikası · Son Güncelleme: 30 Aralık 2026</div>
+      <p>
+        <strong>Mety Studio</strong> tarafından geliştirilen <strong>Alchemix Lab</strong> (paket kimliği: <code>com.alchemixlab.sandbox</code>), çevrimdışı çalışan bir parçacık fiziği ve sandbox savaş oyunudur. Gizliliğinize saygı duyuyor ve uygulamamızı kişisel veri toplamayacak şekilde tasarlıyoruz.
+      </p>
+
+      <h2>1. Veri Toplama ve Paylaşım</h2>
+      <p>
+        Alchemix Lab hiçbir kişisel veriyi, hesap bilgisini, kişi listesini, konum bilgisini, fotoğrafı, ses kaydını veya cihaz kimliğini <strong>toplamaz, harici sunuculara aktarmaz veya üçüncü taraflarla paylaşmaz</strong>.
+      </p>
+
+      <h2>2. Yerel Cihaz Depolaması</h2>
+      <p>
+        Oyun ilerlemeniz (açılan keşifler, kaydedilen sahne kodları, dil tercihi ve ses seviyesi ayarları) yalnızca kendi cihazınızda yerel olarak (<code>localStorage</code>) saklanır. Bu verileri istediğiniz zaman oyun içi sıfırlama seçeneğinden veya cihazınızın uygulama ayarlarından silebilirsiniz.
+      </p>
+
+      <h2>3. Uygulama İzinleri</h2>
+      <ul>
+        <li><strong>Titreşim (<code>VIBRATE</code>):</strong> Yalnızca patlama ve darbe anlarında dokunsal geri bildirim (haptic) sağlamak için kullanılır.</li>
+        <li><strong>İnternet Erişimi (<code>INTERNET</code>):</strong> Android WebView altyapısı tarafından standart olarak eklenir; oyun tamamen çevrimdışı çalışır ve dış sunuculara kullanıcı verisi göndermez.</li>
+      </ul>
+
+      <h2>4. Üçüncü Taraf Hizmetler ve Reklamlar</h2>
+      <p>
+        Alchemix Lab'in mevcut sürümünde üçüncü taraf reklam SDK'sı, analitik takip aracı veya uygulama içi satın alma bulunmamaktadır. Gelecek sürümlerde isteğe bağlı reklam (örneğin Google AdMob) eklenmesi hâlinde bu Gizlilik Politikası ve Google Play Veri Güvenliği bölümü yayın öncesinde güncellenecektir.
+      </p>
+
+      <h2>5. Çocukların Gizliliği</h2>
+      <p>
+        Alchemix Lab 13 yaş ve üzeri genel kitleye yöneliktir ve 13 yaş altındaki çocuklardan bilerek herhangi bir kişisel bilgi toplamaz.
+      </p>
+
+      <h2>6. Politika Değişiklikleri</h2>
+      <p>
+        Yeni özellikler eklendikçe bu Gizlilik Politikası güncellenebilir. Güncellemeler geçerlilik tarihiyle birlikte bu sayfada yayınlanır.
+      </p>
+
+      <h2>7. İletişim</h2>
+      <p>
+        Gizlilik Politikası veya Alchemix Lab hakkında sorularınız için bizimle iletişime geçebilirsiniz:<br />
+        <strong>E-posta:</strong> <a href="mailto:metystudio02@gmail.com">metystudio02@gmail.com</a>
+      </p>
+    </article>
+
+    <footer>
+      &copy; 2026 Mety Studio · Alchemix Lab
+    </footer>
+  </main>
+  <script>
+    function setLang(l) {
+      document.getElementById('lang-en').classList.toggle('hidden', l !== 'en');
+      document.getElementById('lang-tr').classList.toggle('hidden', l !== 'tr');
+      document.getElementById('btn-en').classList.toggle('active', l === 'en');
+      document.getElementById('btn-tr').classList.toggle('active', l === 'tr');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('tr')) setLang('tr');
+  </script>
+</body>
+</html>
